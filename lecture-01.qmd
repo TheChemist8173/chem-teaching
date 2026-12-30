@@ -1,0 +1,134 @@
+---
+lang: en
+---
+
+## Title {.title-slide}
+
+::: {.title-card}
+### CHE 213: Organic Chemistry 1
+
+::: {.textbook-line}
+**OpenStax Organic Chemistry, 10th ed.**
+:::
+
+::: {.chapter-line}
+**Chapter 1: Structure and Bonding**
+:::
+
+---
+
+::: {.instructor-line}
+**Dr. Nicolas Chen**
+:::
+
+::: {.college-line}
+**Anne Arundel Community College**
+:::
+
+<!--
+::: {.date-line}
+**January 26, 2027**
+:::
+-->
+
+:::
+
+::: {.title-footer}
+**Office Location:** CRSC 154 &nbsp;&nbsp;|&nbsp;&nbsp; **Office Hours:** Check Canvas &nbsp;&nbsp;|&nbsp;&nbsp; **Email:** nchen3@aacc.edu
+:::
+
+## 1.1 What Is Organic Chemistry?
+
+- Organic chemistry is the study of **carbon-containing compounds**
+- Carbon bonds to H, O, N, S, P, and halogens
+- Why carbon is unique: **four strong covalent bonds** (tetravalent) and **catenation**
+
+::: {.content-footer}
+Anne Arundel Community College | Dr. Nicolas Chen
+:::
+
+## 1.2 Bonding and Hybridization
+
+- Single bond: $sp^3$, tetrahedral, $109.5^\circ$
+- Double bond: $sp^2$, trigonal planar, $120^\circ$
+- Triple bond: $sp$, linear, $180^\circ$
+
+::: {.content-footer}
+Anne Arundel Community College | Dr. Nicolas Chen
+:::
+
+## 1.3 Neutral Bonding Patterns
+
+| Element | Valence $e^-$ | Bonds | Lone Pairs | Common Bonding |
+|---------|---------------|-------|------------|----------------|
+| H | 1 | 1 | 0 | -H |
+| C | 4 | 4 | 0 | 4 single; 1 double + 2 single |
+| N | 5 | 3 | 1 | 3 single; 1 double + 1 single |
+| O | 6 | 2 | 2 | 2 single; 1 double |
+| X | 7 | 1 | 3 | -F, -Cl, -Br, -I |
+
+::: {.content-footer}
+Anne Arundel Community College | Dr. Nicolas Chen
+:::
+
+## 1.4 Drawing Molecules
+
+| Lewis Structure | Condensed Structure | Bond-Line (Skeletal) |
+|-----------------|---------------------|----------------------|
+| | | |
+| | | |
+| | | |
+
+::: {.content-footer}
+Anne Arundel Community College | Dr. Nicolas Chen
+:::
+
+## 1.5 Alkanes
+
+- Alkanes: $C_nH_{2n+2}$, saturated, only single bonds
+- Each carbon is $sp^3$-hybridized, tetrahedral ($109.5^\circ$)
+- Root name = number of carbons; suffix = **-ane**
+
+| Carbons | Prefix | Alkane | Carbons | Prefix | Alkane |
+|---------|--------|--------|---------|--------|--------|
+| 1 | meth- | methane (CH4) | 6 | hex- | hexane (C6H14) |
+| 2 | eth- | ethane (C2H6) | 7 | hept- | heptane (C7H16) |
+| 3 | prop- | propane (C3H8) | 8 | oct- | octane (C8H18) |
+| 4 | but- | butane (C4H10) | 9 | non- | nonane (C9H20) |
+| 5 | pent- | pentane (C5H12) | 10 | dec- | decane (C10H22) |
+
+::: {.content-footer}
+Anne Arundel Community College | Dr. Nicolas Chen
+:::
+
+## 1.6 Structural Isomers
+
+- Same molecular formula, different connectivity
+- Branching lowers boiling point (weaker LDFs)
+
+| Formula | Isomers | Formula | Isomers |
+|---------|---------|---------|---------|
+| CH4 | 1 | C8H18 | 18 |
+| C2H6 | 1 | C9H20 | 35 |
+| C3H8 | 1 | C10H22 | 75 |
+| C4H10 | 2 | C15H32 | 4,347 |
+| C5H12 | 3 | C20H42 | 366,319 |
+| C6H14 | 5 | C30H62 | 4,111,846,763 |
+| C7H16 | 9 | | |
+
+::: {.content-footer}
+Anne Arundel Community College | Dr. Nicolas Chen
+:::
+
+## 1.7 IUPAC Naming Rules
+
+1. Find the **longest continuous chain** (parent)
+2. Number from the end giving the **lowest locants**
+3. Name substituents (methyl, ethyl, etc.), combine with di-/tri-/tetra-
+4. Alphabetize (ignore di-, tri-, sec-, tert-; keep iso-)
+
+**Example:** 4-ethyl-2,2-dimethylhexane
+
+::: {.content-footer}
+Anne Arundel Community College | Dr. Nicolas Chen
+:::

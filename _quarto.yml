@@ -1,0 +1,21 @@
+project:
+  title: "CHE 213 — Organic Chemistry I"
+  output-dir: _output
+
+format:
+  revealjs:
+    width: 1280
+    height: 720
+    theme: [default, aacc-theme.scss]
+    slide-number: false
+    logo: aacc_logo.png
+    #footer: "Anne Arundel Community College | Dr. Nicolas Chen"
+    scroll-view: false
+    center-title-slide: true
+    embed-resources: true
+    self-contained-math: true
+
+execute:
+  echo: false
+  warning: false
+  error: false

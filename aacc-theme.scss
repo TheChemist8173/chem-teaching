@@ -1,0 +1,158 @@
+/*-- scss:defaults --*/
+$body-bg: #ffffff;                    // pure white background
+$body-color: #222222;                 // dark gray body text
+$link-color: #EB5E28;                 // AACCOrgane for links
+$presentation-heading-color: #0096A0; // AACCTeal for headings
+$font-family-sans-serif: "Arial", "Helvetica Neue", Helvetica, sans-serif;
+$presentation-heading-font: "Arial", "Helvetica Neue", Helvetica, sans-serif;
+$presentation-font-size-root: 32px;   // base font size
+$presentation-line-height: 1.4;
+
+/*-- scss:rules --*/
+
+/* ---------- Content slide headings ---------- */
+.reveal .slides section h2 {
+  color: #0096A0;
+  border-bottom: 3px solid #FFB81C;
+  padding-bottom: 0.2em;
+}
+
+/* ---------- Title slide: simple block layout, centered ---------- */
+.reveal .slides section.title-slide {
+  text-align: center;
+  padding-top: 0.8em;
+  overflow: visible;
+}
+
+/* Hide the literal "Title" heading on the title slide */
+.reveal .slides section.title-slide h2 {
+  border-bottom: none;
+  color: transparent;
+  font-size: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Title card ---------- */
+.reveal .slides section.title-slide .title-card {
+  border: 5px solid #0096A0;
+  border-radius: 28px;
+  padding: 2.5em 2.0em;
+  margin: 0 auto;
+  max-width: 85%;
+  width: 85%;
+  background: #F2FBF5;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.reveal .slides section.title-slide .title-card h3 {
+  color: #0096A0;
+  font-size: 2.2em;
+  margin: 0.25em 0;
+  line-height: 1.2;
+}
+
+.reveal .slides section.title-slide .title-card p {
+  color: #5A6978;
+  font-size: 1.0em;
+  margin: 0.15em 0;
+  line-height: 1.3;
+}
+
+.reveal .slides section.title-slide .title-card strong {
+  color: #FFB81C;
+  font-size: 1.5em;
+}
+
+/* Textbook line — gold */
+.reveal .slides section.title-slide .title-card .textbook-line strong {
+  color: #FFB81C;
+  font-size: 1.5em;
+}
+/* Chapter line — gold */
+.reveal .slides section.title-slide .title-card .chapter-line strong {
+  color: #222222;
+  font-size: 1.5em;
+    font-style: italic;
+}
+
+/* Instructor line — teal */
+.reveal .slides section.title-slide .title-card .instructor-line strong {
+  color: #0096A0;
+  font-size: 1.8em;
+}
+
+/* college line — purple */
+.reveal .slides section.title-slide .title-card .college-line strong {
+  color: #006E8C;
+  font-size: 2.0em;
+}
+
+/* date line — SoftGray */
+.reveal .slides section.title-slide .title-card .date-line strong {
+  color: #5A6978;
+  font-size: 1.5em;
+}
+
+.reveal .slides section.title-slide .title-card hr {
+  border: none;
+  border-top: 8px solid #FFB81C;
+  margin: 0.5em auto;
+  width: 92%;
+}
+
+/* ---------- Title slide footer: pinned to the bottom ---------- */
+.reveal .slides section.title-slide .title-footer {
+  display: block !important;
+  position: absolute;
+  bottom: 0.5em;
+  left: 0;
+  right: 0;
+  width: auto;
+  max-width: none;
+  padding: 0.3em 7.5% 0;
+  font-size: 0.6em;
+  color: #5A6978;
+  border-top: 1px solid #5A6978;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.reveal .slides section.title-slide .title-footer strong {
+  color: #0096A0;
+}
+
+/* ---------- Content slide footer ---------- */
+.reveal .slides section .content-footer {
+  position: absolute;
+  bottom: 0.0em;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.65em;
+  color: #0096A0;
+  border-top: 1px solid #5A6978;
+  padding-top: 0.3em;
+}
+
+/* ---------- Logo: top-right corner ---------- */
+.reveal .slide-logo {
+  bottom: unset !important;
+  top: 10px !important;
+  right: 10px !important;
+  max-height: 110px !important;
+  width: auto !important;
+}
+
+/* ---------- Slide number: bottom-right, above footer ---------- */
+.reveal .slide-number {
+  display: block !important;
+  position: absolute !important;
+  right: 8px !important;
+  bottom: 8px !important;
+  z-index: 100 !important;
+  font-size: 0.5em;
+  color: #5A6978;
+  background: transparent;
+}
